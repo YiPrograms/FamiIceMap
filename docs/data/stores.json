@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-03T15:15:49.400Z",
+    "updatedAt": "2026-12-10T03:30:11.571Z",
     "source": "https://www.family.com.tw/Marketing/storemap/inquiry_iceCream.aspx",
-    "count": 1912,
+    "count": 1911,
     "counts": {
-      "single": 1215,
-      "double": 593,
+      "single": 1198,
+      "double": 611,
       "specialShape": 282,
-      "unclassified": 104
+      "unclassified": 102
     }
   },
   "stores": [
@@ -160,12 +160,11 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "rpotato",
         "fresh",
         "hd"
       ],
-      "machine": "single",
+      "machine": "unknown",
       "specialShape": false
     },
     {
@@ -951,6 +950,7 @@
         "sweetpotato",
         "toilet",
         "rest",
+        "twoice",
         "rpotato",
         "cs",
         "fresh",
@@ -958,7 +958,7 @@
         "hd",
         "jp"
       ],
-      "machine": "unknown",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -1306,6 +1306,7 @@
       "services": [
         "sweetpotato",
         "rest",
+        "twoice",
         "famiice",
         "cs",
         "smart",
@@ -1316,28 +1317,8 @@
         "npork",
         "hd"
       ],
-      "machine": "unknown",
+      "machine": "double",
       "specialShape": true
-    },
-    {
-      "id": "021268",
-      "serviceId": "61268",
-      "name": "全家中山捷運站店",
-      "address": "台北市大同區南京西路１６號Ｂ１",
-      "city": "台北市",
-      "postalCode": "104",
-      "phone": "02-25507063",
-      "latitude": 25.052442,
-      "longitude": 121.520266,
-      "services": [
-        "ice",
-        "sweetpotato",
-        "rpotato",
-        "fresh",
-        "hd"
-      ],
-      "machine": "unknown",
-      "specialShape": false
     },
     {
       "id": "021437",
@@ -2568,6 +2549,7 @@
       "services": [
         "ice",
         "sweetpotato",
+        "icecream",
         "rest",
         "rpotato",
         "dessert",
@@ -2577,7 +2559,7 @@
         "hd",
         "wei"
       ],
-      "machine": "unknown",
+      "machine": "single",
       "specialShape": false
     },
     {
@@ -4024,13 +4006,14 @@
       "services": [
         "sweetpotato",
         "rest",
+        "twoice",
         "famiice",
         "rpotato",
         "cs",
         "eco",
         "hd"
       ],
-      "machine": "unknown",
+      "machine": "double",
       "specialShape": true
     },
     {
@@ -4403,15 +4386,15 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "rest",
+        "twoice",
         "rpotato",
         "cs",
         "eco",
         "hd",
         "wei"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -5582,14 +5565,13 @@
       "services": [
         "ice",
         "sweetpotato",
-        "twoice",
         "costco",
         "cs",
         "eco",
         "hd",
         "wei"
       ],
-      "machine": "double",
+      "machine": "unknown",
       "specialShape": false
     },
     {
@@ -12954,7 +12936,7 @@
       "specialShape": false
     },
     {
-      "id": "026491",
+      "id": "026571",
       "serviceId": "55747",
       "name": "全家新店正民店",
       "address": "新北市新店區中正路２２４號",
@@ -13661,7 +13643,7 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
+        "twoice",
         "costco",
         "cs",
         "tea",
@@ -13673,7 +13655,7 @@
         "fzo",
         "wei"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -14895,7 +14877,7 @@
       "specialShape": false
     },
     {
-      "id": "017112",
+      "id": "026499",
       "serviceId": "19749",
       "name": "全家蘆洲長興店",
       "address": "新北市蘆洲區長安街１６８號１樓",
@@ -16346,16 +16328,16 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "toilet",
         "rest",
+        "twoice",
         "rpotato",
         "cs",
         "fresh",
         "npork",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -16397,7 +16379,6 @@
         "ice",
         "sweetpotato",
         "photo",
-        "icecream",
         "toilet",
         "rest",
         "cs",
@@ -16406,7 +16387,7 @@
         "jp",
         "fzo"
       ],
-      "machine": "single",
+      "machine": "unknown",
       "specialShape": false
     },
     {
@@ -17400,10 +17381,10 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "toilet",
         "rest",
         "veg",
+        "twoice",
         "rpotato",
         "lcoffee",
         "costco",
@@ -17414,7 +17395,7 @@
         "hd",
         "jp"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -18023,12 +18004,12 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
+        "twoice",
         "dessert",
         "grill",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -18593,6 +18574,7 @@
         "sweetpotato",
         "toilet",
         "rest",
+        "twoice",
         "cs",
         "tripk",
         "fresh",
@@ -18600,7 +18582,7 @@
         "npork",
         "hd"
       ],
-      "machine": "unknown",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -22614,7 +22596,7 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
+        "twoice",
         "rpotato",
         "dessert",
         "fresh",
@@ -22622,7 +22604,7 @@
         "hd",
         "wei"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -23526,7 +23508,7 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
+        "twoice",
         "rpotato",
         "dessert",
         "cs",
@@ -23535,7 +23517,7 @@
         "grill",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -24629,12 +24611,11 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "fresh",
         "eco",
         "hd"
       ],
-      "machine": "single",
+      "machine": "unknown",
       "specialShape": false
     },
     {
@@ -24728,7 +24709,7 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
+        "twoice",
         "rpotato",
         "cs",
         "tripk",
@@ -24736,7 +24717,7 @@
         "cooknow",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -24848,10 +24829,10 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
+        "twoice",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -25446,12 +25427,12 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
+        "twoice",
         "rpotato",
         "cs",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -25776,12 +25757,11 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "rpotato",
         "cs",
         "hd"
       ],
-      "machine": "single",
+      "machine": "unknown",
       "specialShape": false
     },
     {
@@ -27743,11 +27723,12 @@
       "services": [
         "ice",
         "sweetpotato",
+        "icecream",
         "tea",
         "tripk",
         "hd"
       ],
-      "machine": "unknown",
+      "machine": "single",
       "specialShape": false
     },
     {
@@ -29762,12 +29743,11 @@
       "services": [
         "ice",
         "sweetpotato",
-        "twoice",
         "cs",
         "hd",
         "wei"
       ],
-      "machine": "double",
+      "machine": "unknown",
       "specialShape": false
     },
     {
@@ -30812,12 +30792,12 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
+        "twoice",
         "costco",
         "hd",
         "fzo"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -31163,9 +31143,9 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "toilet",
         "rest",
+        "twoice",
         "dessert",
         "costco",
         "tea",
@@ -31174,7 +31154,7 @@
         "hd",
         "wei"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -31385,7 +31365,7 @@
       "longitude": 120.765617,
       "services": [
         "ice",
-        "icecream",
+        "twoice",
         "dessert",
         "costco",
         "tea",
@@ -31393,7 +31373,7 @@
         "npork",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -32191,9 +32171,9 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "toilet",
         "rest",
+        "twoice",
         "rpotato",
         "dessert",
         "cs",
@@ -32201,7 +32181,7 @@
         "cooknow",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -32218,11 +32198,11 @@
         "ice",
         "sweetpotato",
         "photo",
-        "icecream",
         "rest",
+        "twoice",
         "hd"
       ],
-      "machine": "single",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -33683,11 +33663,12 @@
       "services": [
         "ice",
         "sweetpotato",
+        "icecream",
         "cs",
         "eco",
         "hd"
       ],
-      "machine": "unknown",
+      "machine": "single",
       "specialShape": false
     },
     {
@@ -35462,13 +35443,14 @@
         "photo",
         "toilet",
         "rest",
+        "twoice",
         "rpotato",
         "cs",
         "tea",
         "eco",
         "hd"
       ],
-      "machine": "unknown",
+      "machine": "double",
       "specialShape": false
     },
     {
@@ -35923,7 +35905,7 @@
       "specialShape": false
     },
     {
-      "id": "018172",
+      "id": "026527",
       "serviceId": "19682",
       "name": "全家柳營敏惠店",
       "address": "台南市柳營區中山東路二段１１１６號",
@@ -39884,7 +39866,6 @@
       "services": [
         "ice",
         "sweetpotato",
-        "icecream",
         "rpotato",
         "dessert",
         "cs",
@@ -39892,7 +39873,7 @@
         "hd",
         "pok"
       ],
-      "machine": "single",
+      "machine": "unknown",
       "specialShape": false
     },
     {
